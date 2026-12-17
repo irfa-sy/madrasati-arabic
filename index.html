@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Media pembelajaran interaktif Bahasa Arab MI Kelas VI Semester 2">
+  <title>Madrasati Arabic | Bahasa Arab MI Kelas VI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">م</span><span>Madrasati <b>Arabic</b><small>Bahasa Arab MI Kelas VI</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <button class="nav-link active" data-page="home">Beranda</button>
+      <button class="nav-link" data-page="lessons">Daftar Bab</button>
+      <button class="nav-link" data-page="about">Petunjuk</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">MEDIA PEMBELAJARAN INTERAKTIF</span>
+          <h1>Belajar Bahasa Arab jadi <span>seru!</span></h1>
+          <p>Jelajahi materi, dengarkan pelafalan, berlatih berbicara, membaca, menulis, dan uji pemahamanmu di setiap bab.</p>
+          <div class="hero-actions">
+            <button class="btn primary" data-page="lessons">Mulai Belajar <span>→</span></button>
+            <button class="btn secondary" data-page="about">Cara menggunakan</button>
+          </div>
+          <div class="hero-note">مَرْحَبًا بِكُمْ فِي تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="book">اَبْجَدِيَّة</div>
+          <div class="bubble bubble-one">أَهْلًا وَسَهْلًا</div>
+          <div class="bubble bubble-two">📚</div>
+          <div class="plant">🌿</div>
+        </div>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">MULAI DARI SINI</span><h2>Empat keterampilan bahasa</h2></div></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon listen">🎧</div><h3>Istima' · الاستماع</h3><p>Menyimak kosakata dan kalimat bahasa Arab.</p></article>
+        <article class="skill-card"><div class="skill-icon speak">🗣️</div><h3>Kalam · الكلام</h3><p>Berlatih mengucapkan kata dan percakapan.</p></article>
+        <article class="skill-card"><div class="skill-icon read">📖</div><h3>Qira'ah · القراءة</h3><p>Membaca teks dan memahami isinya.</p></article>
+        <article class="skill-card"><div class="skill-icon write">✍️</div><h3>Kitabah · الكتابة</h3><p>Berlatih menulis kosakata dan kalimat.</p></article>
+      </div>
+      <div class="teacher-strip"><div><span class="eyebrow">UNTUK SISWA DAN GURU</span><h2>Belajar, berlatih, lalu evaluasi.</h2><p>Setiap bab memiliki materi dan evaluasi tersendiri. Guru dapat mendampingi siswa menggunakan media ini di kelas.</p></div><button class="btn light" data-page="lessons">Lihat semua bab →</button></div>
+    </section>
+
+    <section id="lessons" class="page">
+      <div class="page-heading"><span class="eyebrow">BAHASA ARAB · KELAS VI · SEMESTER 2</span><h1>Daftar Bab Pembelajaran</h1><p>Pilih bab untuk mempelajari materi dan mengerjakan evaluasi.</p></div>
+      <div id="lessonGrid" class="lesson-grid"></div>
+      <p class="small-note">Catatan: judul dan isi bab pada versi awal ini adalah contoh/template. Ganti sesuai buku dan pembagian semester yang digunakan dosen.</p>
+    </section>
+
+    <section id="lessonDetail" class="page">
+      <button class="back-link" data-page="lessons">← Kembali ke daftar bab</button>
+      <div id="lessonHeader" class="lesson-header"></div>
+      <div class="tabs" id="skillTabs">
+        <button class="tab active" data-skill="materi">Materi</button>
+        <button class="tab" data-skill="istima">🎧 Istima'</button>
+        <button class="tab" data-skill="kalam">🗣️ Kalam</button>
+        <button class="tab" data-skill="qiraah">📖 Qira'ah</button>
+        <button class="tab" data-skill="kitabah">✍️ Kitabah</button>
+        <button class="tab eval-tab" data-skill="evaluasi">⭐ Evaluasi</button>
+      </div>
+      <div id="skillContent" class="content-panel"></div>
+    </section>
+
+    <section id="about" class="page">
+      <div class="page-heading"><span class="eyebrow">PANDUAN PENGGUNA</span><h1>Petunjuk penggunaan</h1><p>Ikuti langkah sederhana berikut untuk menggunakan media.</p></div>
+      <div class="guide-list">
+        <article><span>01</span><div><h3>Pilih bab</h3><p>Buka menu Daftar Bab, lalu pilih materi yang ingin dipelajari.</p></div></article>
+        <article><span>02</span><div><h3>Pelajari empat maharah</h3><p>Buka Istima', Kalam, Qira'ah, dan Kitabah. Kerjakan aktivitas yang tersedia.</p></div></article>
+        <article><span>03</span><div><h3>Kerjakan evaluasi</h3><p>Pilih jawaban pada setiap soal, lalu tekan tombol Periksa Jawaban untuk melihat nilai.</p></div></article>
+        <article><span>04</span><div><h3>Ulangi jika diperlukan</h3><p>Pelajari kembali materi dan coba evaluasi lagi untuk meningkatkan pemahaman.</p></div></article>
+      </div>
+      <div class="notice"><b>Catatan untuk guru:</b> fitur suara menggunakan kemampuan browser/perangkat. Untuk penggunaan kelas, pastikan volume aktif dan uji mikrofon sebelum pembelajaran.</div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">مَدرَسَتِي العَرَبِيَّة</div><p>Madrasati Arabic · Media Pembelajaran Bahasa Arab MI Kelas VI</p><p class="creator">Dibuat oleh: <b>Nama Mahasiswa</b> · NIM: <b>Isi NIM</b></p><small>Materi dapat disesuaikan dengan buku ajar dan kurikulum yang digunakan.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
